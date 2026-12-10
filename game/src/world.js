@@ -486,7 +486,7 @@ export function playerMove(state, dx, dy) {
 export function waitTurn(state) {
   if (state.phase !== 'play') return;
   state.turns += 1;
-  pushLog(state, 'You wait, listening to the mountain.');
+  pushLog(state, 'You hold still, listening to the wind pick through the pines.');
   enemyTurn(state);
 }
 
